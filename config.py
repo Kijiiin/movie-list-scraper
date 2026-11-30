@@ -10,7 +10,7 @@
 #   streamingcommunity.tv
 # ============================================================
 
-STREAMING_DOMAIN = "streamingcommunityz.mov"
+STREAMING_DOMAIN = "streamingcommunityz.racing"
 
 # URL di base
 BASE_URL = f"https://{STREAMING_DOMAIN}"
